@@ -1,0 +1,1 @@
+# zynova-demo-assets
